@@ -103,5 +103,15 @@
                 "reference": "1 John 4:19"
             }
         ]
+    },
+        {
+        "hour": 16,
+        "verses": [
+            {
+                "minute": 3,
+                "text": "Commit to the LORD whatever you do, and he will establish your plan",
+                "reference": "proverbs 16:3"
+            }
+        ]
     }
 ]
