@@ -1,0 +1,107 @@
+[
+    {
+        "hour": 3,
+        "verses": [
+            {
+                "minute": 16,
+                "text": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
+                "reference": "John 3:16"
+            },
+            {
+                "minute": 5,
+                "text": "Trust in the Lord with all your heart, and do not lean on your own understanding.",
+                "reference": "Proverbs 3:5"
+            }
+        ]
+    },
+    {
+        "hour": 23,
+        "verses": [
+            {
+                "minute": 1,
+                "text": "The Lord is my shepherd; I shall not want.",
+                "reference": "Psalm 23:1"
+            }
+        ]
+    },
+    {
+        "hour": 2,
+        "verses": [
+            {
+                "minute": 13,
+                "text": "I can do all things through him who strengthens me.",
+                "reference": "Philippians 4:13"
+            },
+            {
+                "minute": 4,
+                "text": "Not looking to your own interests but each of you to the interests of the others.",
+                "reference": "Philippians 2:4"
+            }
+        ]
+    },
+    {
+        "hour": 10,
+        "verses": [
+            {
+                "minute": 9,
+                "text": "If you declare with your mouth, 'Jesus is Lord,' and believe in your heart that God raised him from the dead, you will be saved.",
+                "reference": "Romans 10:9"
+            }
+        ]
+    },
+    {
+        "hour": 6,
+        "verses": [
+            {
+                "minute": 26,
+                "text": "Look at the birds of the air; they do not sow or reap or store away in barns, and yet your heavenly Father feeds them. Are you not much more valuable than they?",
+                "reference": "Matthew 6:26"
+            }
+        ]
+    },
+    {
+        "hour": 11,
+        "verses": [
+            {
+                "minute": 34,
+                "text": "\"Your eye is the lamp of your body. When your eyes are healthy, your whole body also is full of light. But when they are unhealthy, your body also is full of darkness\".",
+                "reference": "Luke 11:34"
+            },
+            {
+                "minute": 37,
+                "text": "\"They were stoned; they were sawn in two; they were put to the test by torture; they died by the sword. They went about in sheepskins and goatskins, destitute, persecuted and mistreated\".",
+                "reference": "Hebrews 11:37"
+            },
+            {
+                "minute": 41,
+                "text": "But now as for what is inside you\u2014be generous to the poor, and everything will be clean for you",
+                "reference": "Luke 11:41"
+            }
+        ]
+    },
+    {
+        "hour": 12,
+        "verses": [
+            {
+                "minute": 36,
+                "text": "But I tell you that everyone will have to give account on the day of judgment for every empty word they have spoken.",
+                "reference": "Matthew 12:36"
+            },
+            {
+                "minute": 41,
+                "text": "The men of Nineveh will stand up at the judgment with this generation and condemn it; for they repented at the preaching of Jonah, and now something greater than Jonah is here.",
+                "reference": "matthew 12:41"
+            }
+        ]
+    },
+    {
+        "hour": 4,
+        "verses": [
+            {
+                "minute": 19,
+                "text": "We love because he first loved us",
+                "reference": "1 John 4:19"
+            }
+        ]
+    }
+]
